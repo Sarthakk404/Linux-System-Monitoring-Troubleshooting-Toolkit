@@ -1,0 +1,7 @@
+reports/*.txt
+!reports/sample/
+!reports/sample/*.txt
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Linux System Monitoring Toolkit</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--panel:#142137;--text:#edf3fb;--muted:#aab8cc;--accent:#7ce0bd;--line:#2b3b55}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,sans-serif}
+main{width:min(950px,92%);margin:auto;padding:58px 0}.hero,.panel,.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}
+.kicker{color:var(--accent);letter-spacing:.12em;text-transform:uppercase;font-size:.8rem;font-weight:700}
+h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.1;margin:.6rem 0}h2{margin-top:2.2rem}
+p{color:var(--muted)}a{color:var(--accent)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:14px}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:30px;padding:3px 10px;margin:4px;color:var(--muted);font-size:.85rem}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#080e19;border:1px solid var(--line);border-radius:10px;padding:16px;color:var(--accent)}
+footer{border-top:1px solid var(--line);margin-top:40px;padding-top:20px;color:var(--muted)}
+</style></head><body><main>
+<section class="hero"><div class="kicker">Linux · Bash · Troubleshooting</div>
+<h1>Linux System Monitoring &amp; Troubleshooting Toolkit</h1>
+<p>A practical Bash project for collecting Linux system health information, checking service status, reviewing system logs, and generating timestamped diagnostic reports.</p>
+<span class="tag">Ubuntu / WSL2</span><span class="tag">Bash scripting</span><span class="tag">Read-only diagnostics</span>
+<p><a href="https://github.com/YOUR-USERNAME/linux-system-monitoring-toolkit">View source on GitHub</a> · <a href="../README.md">Project README</a></p></section>
+<h2>Features</h2><div class="grid">
+<article class="card"><h3>System health</h3><p>Hostname, kernel, uptime, CPU load, memory and filesystem usage.</p></article>
+<article class="card"><h3>Service checks</h3><p>Checks whether a named systemd service exists and is active.</p></article>
+<article class="card"><h3>Log review</h3><p>Collects recent warning-and-higher journal messages where available.</p></article>
+<article class="card"><h3>Reports</h3><p>Saves timestamped text reports for later review.</p></article></div>
+<h2>Run locally</h2><section class="panel"><pre>chmod +x scripts/*.sh
+./scripts/health_report.sh
+./scripts/service_check.sh cron
+./scripts/log_report.sh</pre>
+<p>The scripts run on your Linux/WSL2 machine. This website is documentation only; it does not execute commands on visitors' computers.</p></section>
+<h2>Project structure</h2><section class="panel"><pre>scripts/  Bash utilities
+docs/     Architecture, testing and troubleshooting lab
+reports/  Curated sample output
+site/     Static portfolio page</pre></section>
+<h2>Safety and limitations</h2><p>Read-only diagnostics. No services are stopped, no files deleted, and no system settings changed. This is not a continuous monitoring or remote alerting platform. Review and redact private information before publishing reports.</p>
+<footer>Portfolio project · Replace the GitHub username link after publishing your repository.</footer>
+</main></body></html>

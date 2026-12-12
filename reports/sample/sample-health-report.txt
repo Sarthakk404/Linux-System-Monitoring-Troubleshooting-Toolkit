@@ -1,0 +1,18 @@
+LINUX SYSTEM HEALTH REPORT
+Illustrative sample only — not collected from a real machine.
+Hostname: linux-lab
+Kernel: Linux 6.x
+Uptime: up 1 hour
+
+CPU AND LOAD
+Logical CPU cores: 4
+Load average (1, 5, 15 min): 0.12, 0.08, 0.05
+
+MEMORY
+Run ./scripts/health_report.sh for real memory values.
+
+FILESYSTEM USAGE
+Run ./scripts/health_report.sh for real filesystem values.
+
+FILESYSTEMS AT OR ABOVE 80% USED
+No illustrative filesystem crosses the threshold.
